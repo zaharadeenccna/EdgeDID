@@ -1,0 +1,8 @@
+{
+  "machine": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "n": 3000,
+  "sign_ms": 0.0336,
+  "verify_ms": 0.0896,
+  "sign_p95_ms": 0.0625,
+  "verify_p95_ms": 0.13870499999999997
+}
