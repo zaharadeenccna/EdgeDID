@@ -18,7 +18,7 @@ Run on Windows with Python 3.14.11. Runs on the CPU; no GPU is needed.
 
 run_experiments.py times cryptography on the machine it runs on, so latency values
 vary between computers. The times used in the paper are in results/config_used.json.
-Re-running it overwrites the files in results/, so keep a copy of the originals.
+
 
 ## Files
     config.py            simulation assumptions
